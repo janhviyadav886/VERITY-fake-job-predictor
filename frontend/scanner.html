@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VERITY | Job Scanner</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="noise"></div>
+
+  <nav class="navbar">
+    <a href="index.html" class="brand"><span class="brand-icon">V</span> VERITY<span class="brand-dot">.</span></a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a class="active" href="scanner.html">Job Scanner</a>
+      <a href="technology.html">Technology</a>
+    </div>
+    <a href="index.html" class="nav-cta">Back to Home ↗</a>
+    <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+  </nav>
+
+  <main class="scanner-main">
+    <div class="page-heading reveal">
+      <div class="eyebrow"><span class="live-dot"></span> VERITY INTELLIGENCE SYSTEM</div>
+      <h1>Let's inspect the <span class="gradient-text">opportunity.</span></h1>
+      <p class="muted">Enter the available details of a job posting. Our model will analyse the submitted information.</p>
+    </div>
+
+    <div class="scanner-layout">
+      <form id="jobForm" class="scanner-form reveal">
+        <div class="form-header">
+          <div><span class="section-tag">INPUT / 01</span><h2>Job information</h2></div>
+          <span class="form-badge">LIVE ANALYSIS</span>
+        </div>
+
+        <div class="form-grid">
+          <div class="field full">
+            <label for="title">Job title *</label>
+            <input id="title" name="title" placeholder="e.g. Software Engineer" required>
+          </div>
+          <div class="field full">
+            <label for="company_profile">Company profile</label>
+            <textarea id="company_profile" name="company_profile" placeholder="Tell us about the company..." rows="3"></textarea>
+          </div>
+          <div class="field full">
+            <label for="description">Job description *</label>
+            <textarea id="description" name="description" placeholder="Describe the job responsibilities..." rows="5" required></textarea>
+          </div>
+          <div class="field full">
+            <label for="requirements">Requirements</label>
+            <textarea id="requirements" name="requirements" placeholder="Skills, qualifications and experience..." rows="4"></textarea>
+          </div>
+          <div class="field full">
+            <label for="benefits">Benefits</label>
+            <textarea id="benefits" name="benefits" placeholder="Salary, benefits and other facilities..." rows="3"></textarea>
+          </div>
+
+          <div class="field">
+            <label for="employment_type">Employment type</label>
+            <select id="employment_type" name="employment_type">
+              <option value="">Not specified</option>
+              <option>Full-time</option><option>Part-time</option>
+              <option>Contract</option><option>Temporary</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="required_experience">Required experience</label>
+            <select id="required_experience" name="required_experience">
+              <option value="">Not specified</option>
+              <option>Internship</option><option>Entry level</option>
+              <option>Associate</option><option>Mid-Senior level</option>
+              <option>Director</option><option>Executive</option>
+              <option>Not Applicable</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="required_education">Required education</label>
+            <select id="required_education" name="required_education">
+              <option value="">Not specified</option>
+              <option>High School or equivalent</option>
+              <option>Some College Coursework Completed</option>
+              <option>Vocational</option><option>Certification</option>
+              <option>Associate Degree</option><option>Bachelor's Degree</option>
+              <option>Master's Degree</option><option>Doctorate</option>
+              <option>Professional</option><option>Some High School Coursework</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="industry">Industry</label>
+            <input id="industry" name="industry" placeholder="e.g. Information Technology">
+          </div>
+          <div class="field">
+            <label for="function">Job function</label>
+            <input id="function" name="function" placeholder="e.g. Engineering">
+          </div>
+        </div>
+
+        <div class="toggle-area">
+          <div class="toggle-row"><div><strong>Remote work</strong><small>Is telecommuting available?</small></div><label class="switch"><input type="checkbox" id="telecommuting"><span></span></label></div>
+          <div class="toggle-row"><div><strong>Company logo</strong><small>Does the listing show a company logo?</small></div><label class="switch"><input type="checkbox" id="has_company_logo"><span></span></label></div>
+          <div class="toggle-row"><div><strong>Screening questions</strong><small>Does the listing include questions?</small></div><label class="switch"><input type="checkbox" id="has_questions"><span></span></label></div>
+        </div>
+
+        <button type="submit" id="analyseBtn" class="button button-primary submit-button">
+          <span id="buttonText">Analyse job posting</span><span>↗</span>
+        </button>
+        <p class="form-note">* Required fields. Results are model predictions, not guarantees.</p>
+      </form>
+
+      <aside class="result-column">
+        <div class="result-card reveal" id="resultCard">
+          <div class="result-top"><span class="section-tag">OUTPUT / 02</span><span class="result-indicator"><span class="live-dot"></span> MODEL OUTPUT</span></div>
+          <div id="resultIcon" class="result-icon">◎</div>
+          <div id="resultLabel" class="result-label">Awaiting input</div>
+          <h2 id="resultTitle">Your analysis<br>starts here.</h2>
+          <p id="resultDescription" class="muted">Submit a job posting to receive a prediction from the VERITY machine learning model.</p>
+          <div class="result-divider"></div>
+          <div class="metric-row"><span>Decision score</span><strong id="decisionScore">—</strong></div>
+          <div class="metric-row"><span>Model threshold</span><strong id="threshold">—</strong></div>
+          <div class="result-foot" id="resultFoot">Waiting for a job posting</div>
+        </div>
+
+        <div class="side-note reveal">
+          <span class="side-note-icon">✳</span>
+          <div><strong>Think before you trust.</strong><p>Always independently verify employers, contact details and job offers.</p></div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <a href="index.html" class="brand"><span class="brand-icon">V</span> VERITY<span class="brand-dot">.</span></a>
+    <span>Machine learning for smarter job discovery.</span><span>© 2026 VERITY</span>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

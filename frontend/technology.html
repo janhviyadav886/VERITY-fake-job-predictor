@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VERITY | Technology</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="noise"></div>
+
+  <nav class="navbar">
+    <a href="index.html" class="brand"><span class="brand-icon">V</span> VERITY<span class="brand-dot">.</span></a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="scanner.html">Job Scanner</a>
+      <a class="active" href="technology.html">Technology</a>
+    </div>
+    <a href="scanner.html" class="nav-cta">Try the model ↗</a>
+    <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+  </nav>
+
+  <main>
+    <section class="technology-hero reveal">
+      <div class="eyebrow"><span class="live-dot"></span> BEHIND THE INTELLIGENCE</div>
+      <h1>Under the hood of<br><span class="gradient-text">VERITY.</span></h1>
+      <p class="muted">A machine learning pipeline designed to identify patterns associated with fraudulent job postings.</p>
+    </section>
+
+    <section class="section pipeline-section">
+      <div class="section-tag reveal">01 / THE PIPELINE</div>
+      <h2 class="reveal">From raw text to <span class="gradient-text">prediction.</span></h2>
+      <div class="pipeline">
+        <div class="pipeline-step reveal"><span class="pipeline-index">01</span><div class="pipeline-icon">▤</div><h3>Job input</h3><p>Job title, company profile, description, requirements and other attributes.</p></div>
+        <div class="pipeline-connector">→</div>
+        <div class="pipeline-step reveal"><span class="pipeline-index">02</span><div class="pipeline-icon">⌘</div><h3>Preprocessing</h3><p>Text cleaning, normalisation, missing-value signals and feature extraction.</p></div>
+        <div class="pipeline-connector">→</div>
+        <div class="pipeline-step reveal"><span class="pipeline-index">03</span><div class="pipeline-icon">✳</div><h3>ML pipeline</h3><p>The saved model processes the prepared features and generates a score.</p></div>
+        <div class="pipeline-connector">→</div>
+        <div class="pipeline-step reveal"><span class="pipeline-index">04</span><div class="pipeline-icon">◎</div><h3>Prediction</h3><p>The score is compared with the configured threshold to produce a prediction.</p></div>
+      </div>
+    </section>
+
+    <section class="section tech-details">
+      <div class="tech-detail-grid">
+        <div class="tech-detail reveal">
+          <div class="section-tag">02 / FEATURE ENGINEERING</div>
+          <h2>More than just <span class="gradient-text">words.</span></h2>
+          <p class="muted">The preprocessing stage prepares textual and categorical information for the trained model.</p>
+        </div>
+        <div class="detail-list reveal">
+          <div class="detail-item"><span>01</span><div><strong>Text normalisation</strong><p>Cleaning and standardising job-related text.</p></div></div>
+          <div class="detail-item"><span>02</span><div><strong>Text statistics</strong><p>Extracting length and missing-information signals.</p></div></div>
+          <div class="detail-item"><span>03</span><div><strong>Pattern indicators</strong><p>Preparing URL and email-related indicators.</p></div></div>
+          <div class="detail-item"><span>04</span><div><strong>Categorical features</strong><p>Using employment, education, experience and industry information.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section architecture-section">
+      <div class="section-tag reveal">03 / SYSTEM ARCHITECTURE</div>
+      <h2 class="reveal">The system <span class="gradient-text">architecture.</span></h2>
+      <div class="architecture reveal">
+        <div class="architecture-node"><span>01</span><strong>Frontend</strong><small>HTML · CSS · JavaScript</small></div>
+        <div class="architecture-arrow">↓ HTTP request</div>
+        <div class="architecture-node highlighted"><span>02</span><strong>FastAPI backend</strong><small>POST /predict</small></div>
+        <div class="architecture-arrow">↓ preprocessing</div>
+        <div class="architecture-node"><span>03</span><strong>Saved ML pipeline</strong><small>fake_job_classifier.joblib</small></div>
+        <div class="architecture-arrow">↓ prediction response</div>
+        <div class="architecture-node"><span>04</span><strong>Result interface</strong><small>Prediction · Decision score · Threshold</small></div>
+      </div>
+    </section>
+
+    <section class="cta-section reveal">
+      <div class="section-tag">04 / EXPERIENCE IT</div>
+      <h2>Now see the model<br><span class="gradient-text">in action.</span></h2>
+      <p>Submit a job posting and explore the prediction interface.</p>
+      <a href="scanner.html" class="button button-primary">Open job scanner ↗</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="index.html" class="brand"><span class="brand-icon">V</span> VERITY<span class="brand-dot">.</span></a>
+    <span>Machine learning for smarter job discovery.</span><span>© 2026 VERITY</span>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
