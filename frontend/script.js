@@ -3,7 +3,7 @@
    If frontend and backend are deployed separately, replace this URL
    with your deployed FastAPI backend URL.
 */
-const API_BASE_URL = "https://verity-fake-job-predictor-1.onrender.com";
+const API_BASE_URL = "https://verity-fake-job-predictor1.onrender.com";
 const API_ENDPOINT = `${API_BASE_URL.replace(/\/$/, "")}/predict`;
 
 /* MOBILE NAVIGATION */
